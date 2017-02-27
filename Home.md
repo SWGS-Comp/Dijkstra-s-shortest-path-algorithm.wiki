@@ -11,3 +11,12 @@ It compares each possibility of reaching that node and works out which will take
 Here we can see Dijkstra's algorithm comparing all the values and finding the shortest path of 1>3>6>5 with a distance of 20.
 
 The "∞" symbol is a placeholder for a node which hasn't been visited yet, so that no matter what comparisons made to it, the distance is smaller than its placeholder value.
+
+
+
+
+
+![](https://upload.wikimedia.org/wikipedia/commons/2/23/Dijkstras_progress_animation.gif)
+
+
+This shows Dijkstra's algorithm in a more mainstream use, with distance represented as shade of colour and distance between nodes being constant.
