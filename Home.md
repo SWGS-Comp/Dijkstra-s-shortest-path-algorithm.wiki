@@ -16,4 +16,4 @@ The "∞" symbol is a placeholder for a node which hasn't been visited yet, so t
 ![](https://upload.wikimedia.org/wikipedia/commons/2/23/Dijkstras_progress_animation.gif)
 
 
-This shows Dijkstra's algorithm in a more mainstream use, with distance represented as shade of colour and distance between nodes being constant.
+This shows Dijkstra's algorithm in a more mainstream use, with distance represented as shade of colour and distance between nodes being constant. It can be used to find efficient paths for computers in a certain environment.
