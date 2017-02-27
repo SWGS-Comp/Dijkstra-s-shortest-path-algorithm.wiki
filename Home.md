@@ -13,14 +13,6 @@ Here we can see Dijkstra's algorithm comparing all the values and finding the sh
 The "∞" symbol is a placeholder for a node which hasn't been visited yet, so that no matter what comparisons made to it, the distance is smaller than its placeholder value.
 
 
-
-
-
-
-
-
-
-
 ![](https://upload.wikimedia.org/wikipedia/commons/2/23/Dijkstras_progress_animation.gif)
 
 
